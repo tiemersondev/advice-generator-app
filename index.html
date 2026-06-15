@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advice Generator App</title>
+  <link rel="icon" href="assets/images/favicon-32x32.png" type="image/x-icon">
+
+  <!-- Google Font: Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <main class="app" role="main">
+    <article class="advice-card" aria-live="polite">
+      <header class="advice-card__header">
+        <p class="advice-card__label">
+          ADVICE <span class="advice-card__id">#117</span>
+        </p>
+      </header>
+
+      <p class="advice-card__text">
+        “It is easy to sit up and take notice, what's difficult is getting up and taking action.”
+      </p>
+
+      <div class="advice-card__divider" aria-hidden="true">
+        <span class="advice-card__line"></span>
+        <span class="advice-card__pause">
+          <span class="advice-card__pause-bar"></span>
+          <span class="advice-card__pause-bar"></span>
+        </span>
+        <span class="advice-card__line"></span>
+      </div>
+
+      <p class="advice-card__status" role="status" aria-live="polite"></p>
+    </article>
+
+    <button
+      class="advice-card__dice-button"
+      type="button"
+      aria-label="Get new advice"
+    >
+      <!-- Substitua o src pelo arquivo real em assets/icons/ -->
+      <img
+        src="assets/images/icon-dice.svg"
+        alt=""
+        class="advice-card__dice-icon"
+      >
+    </button>
+  </main>
+
+  <script src="./js/script.js" defer></script>
+</body>
+</html>
